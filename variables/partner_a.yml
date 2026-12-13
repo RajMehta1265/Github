@@ -1,5 +1,5 @@
 partner: partner_a
-retry_limit: 5
+retry_limit: 7
 timeout_sec: 30
 overrides:
   region: "ap-south-1"  # default primary region
