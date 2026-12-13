@@ -1,0 +1,7 @@
+# Ignosis Variable File Ownership
+# Enforce by enabling "Require review from Code Owners" in Branch Protection / Ruleset
+# (Available on GitHub Free for PUBLIC repos, or GitHub Pro/Team/Enterprise for PRIVATE repos).
+/.github/                      @RajMehta1265
+/scripts/                      @RajMehta1265
+/schema/                       @RajMehta1265
+/variables/                    @RajMehta1265
