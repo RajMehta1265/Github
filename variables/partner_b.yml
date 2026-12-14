@@ -1,4 +1,4 @@
 partner: "partner_b"
-retry_limit: 5
+retry_limit: 8
 timeout_sec: 30
 enabled: true
